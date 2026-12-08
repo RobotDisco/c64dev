@@ -1,0 +1,4 @@
+- [ ] cheap feedback loops for testing
+  - [ ] Write a workflow for quickly "compiling" and running our code on an emulator
+  - [ ] Replace petcat control character codes with ~CHR$(...)~ invocations instead, as that is more portable and enables ~cbmbasic~ checking.
+  - [ ] Use ~cbmbasic~ to do limited evaluation after uppercasing everything; it won't test everything but it will test BASIC syntax and machine-independent logic. Don't check error code, check output for ERROR messages.
