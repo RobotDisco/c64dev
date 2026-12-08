@@ -1,0 +1,5 @@
+# Tokenized program output
+*.prg
+
+# cached dev environment/shell
+/.direnv/
